@@ -1,11 +1,14 @@
 # Operating System
 .DS_Store
 Thumbs.db
+*.pem
 
-# Logs
-*.log
-
-# IDEs
+# IDEs y Editores
 .vscode/
 .cursor/
 .idea/
+.claude/
+
+# Raíz limpia
+node_modules/
+.env*
