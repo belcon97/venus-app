@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Venus Station
 
-## Getting Started
+Venus Station es el panel de administración centralizado para el ecosistema Venus App. Diseñado para gestionar la lógica de negocio B2B, permite a los roles `SUPER_ADMIN` y `ADMIN` configurar empresas, supervisar la infraestructura de edificios, gestionar plantas y optimizar la asignación de espacios de trabajo en tiempo real.
 
-First, run the development server:
+## Stack Tecnológico
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Framework:** Next.js 16 (App Router)
+- **UI:** React 19, Tailwind CSS
+- **Database & ORM:** PostgreSQL (Supabase), Prisma 7
+- **Validación:** Zod
+- **Lenguaje:** TypeScript
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Requisitos Previos
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Node.js (versión 20 o superior)
+- npm o pnpm
+- Una cuenta en [Supabase](https://supabase.com/)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Configuración
 
-## Learn More
+1. Entrar a la carpeta web/
+2. Instalar dependencias
+3. Configurar variables de entorno (apuntando a .env.example)
+4. Aplicar migraciones de Prisma
 
-To learn more about Next.js, take a look at the following resources:
+## Correr el proyecto
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+(npm run dev, localhost:3000)
