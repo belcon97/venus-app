@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { registerUser } from "./actions";
 
@@ -74,6 +75,10 @@ export default function RegisterPage() {
       <button onClick={handleSubmit}>Registrarse</button>
 
       {error && <p className="text-red-500"> {error}</p>}
+      <p>
+        {" "}
+        Ya tienes cuenta? <Link href="/login">Inicia sesion</Link>
+      </p>
     </div>
   );
 }
