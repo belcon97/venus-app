@@ -1,13 +1,13 @@
 # Venus Station
 
-Venus Station es el panel de administración centralizado para el ecosistema Venus App. Diseñado para gestionar la lógica de negocio B2B, permite a los roles `SUPER_ADMIN` y `ADMIN` configurar empresas, supervisar la infraestructura de edificios, gestionar plantas y optimizar la asignación de espacios de trabajo en tiempo real.
+Venus Station es el panel de administracion centralizado para el ecosistema Venus App. Diseñado para gestionar la logica de negocio B2B, permite a los roles `SUPER_ADMIN` y `ADMIN` configurar empresas, supervisar la infraestructura de edificios, gestionar plantas y optimizar la asignación de espacios de trabajo en tiempo real.
 
 ## Stack Tecnológico
 
 - **Framework:** Next.js 16 (App Router)
 - **UI:** React 19, Tailwind CSS
-- **Database & ORM:** PostgreSQL (Supabase), Prisma 7
-- **Validación:** Zod
+- **Database & ORM:** PostgreSQL - (Supabase), Prisma 7
+- **Validacion:** Zod
 - **Lenguaje:** TypeScript
 
 ## Requisitos Previos
@@ -16,7 +16,7 @@ Venus Station es el panel de administración centralizado para el ecosistema Ven
 - npm o pnpm
 - Una cuenta en [Supabase](https://supabase.com/)
 
-## Configuración
+## Configuracion
 
 1. Entrar a la carpeta web/
 2. Instalar dependencias
